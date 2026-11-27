@@ -9,6 +9,10 @@ Claude, Codex এবং অন্য এজেন্টদের জন্য �
 | [`bd-facebook-ad-copy`](skills/bd-facebook-ad-copy/SKILL.md) | Facebook/Instagram ad copy for Bangladeshi buyers: hook → proof → offer → one CTA, three A/B variants, policy-safe |
 | [`bd-invoice-quotation`](skills/bd-invoice-quotation/SKILL.md) | Invoices, cash memos, quotations with lakh/crore formatting and amount in words (টাকা কথায়) |
 | [`bangla-design-text`](skills/bangla-design-text/SKILL.md) | Bangla in posters, web pages and PDFs: Unicode vs Bijoy, fonts, broken যুক্তবর্ণ checks, typography |
+| [`bangla-proofreader`](skills/bangla-proofreader/SKILL.md) | Proofread Bangla: বানান (Bangla Academy), punctuation, digits, register — corrected text plus a table of every change |
+| [`bangla-reels-script`](skills/bangla-reels-script/SKILL.md) | Reels/Shorts/TikTok scripts in Bangla: 2-second hook, shot-by-shot table, on-screen text, caption, alternative hooks |
+| [`bangla-seo-article`](skills/bangla-seo-article/SKILL.md) | Bangla articles that rank: Bangla + English + Banglish keywords, title/meta/slug, FAQ, tables |
+| [`bd-inbox-reply`](skills/bd-inbox-reply/SKILL.md) | Facebook page inbox & comment replies: "দাম কত?", COD, delivery, complaints, saved-reply packs |
 
 ## Install
 
